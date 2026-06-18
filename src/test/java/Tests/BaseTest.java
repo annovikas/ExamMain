@@ -25,7 +25,7 @@ public class BaseTest {
         options.addArguments("--disable-notifications");
         options.addArguments("--disable-infobars");
         options.addArguments("--disable-extensions");
-        options.addArguments("--incognito");
+//        options.addArguments("--incognito");
 
 //      Run in headless mode
         options.addArguments("--headless=new");
